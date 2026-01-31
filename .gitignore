@@ -1,0 +1,24 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===== Virtual Environment =====
+venv/
+pyvenv.cfg
+
+# ===== Environment Variables =====
+.env
+
+# ===== IDE / Tools =====
+.vscode/
+.idea/
+.qodo/
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
